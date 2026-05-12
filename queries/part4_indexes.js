@@ -9,8 +9,8 @@ const dbRef = db.getSiblingDB(dbName);
 print("\n=== Part 4: Indexes and Optimization ===");
 
 // for debug purpose
-const RUN_TASK_1 = false;
-const RUN_TASK_2 = false;
+const RUN_TASK_1 = true;
+const RUN_TASK_2 = true;
 const RUN_TASK_3 = true;
 
 // ------------------------------------------------------------
